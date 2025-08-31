@@ -42,13 +42,11 @@ public class ReservationSystem {
         HashMap<Integer, Reservation> reservations = new HashMap<>();
         int pnrCounter = 1001; // start PNR from 1001
 
-        // Hardcoded user for login
         String userId = "user";
         String password = "pass";
 
         System.out.println("Welcome to the Online Reservation System");
 
-        // Login with max 3 attempts
         boolean loggedIn = false;
         for (int attempts = 0; attempts < 3; attempts++) {
             System.out.print("Enter User ID: ");
@@ -148,3 +146,4 @@ public class ReservationSystem {
         scanner.close();
     }
 }
+
